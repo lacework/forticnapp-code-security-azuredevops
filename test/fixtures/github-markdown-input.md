@@ -1,13 +1,13 @@
-### Lacework Code Security
+### FortiCNAPP Code Security
 
-When a Pull Request in a repository is submitted, the Lacework FortiCNAPP runs scans on both the source and target branches and compares the results to identify any issues / vulnerabilities which will be introduced by the source branch.
-[See summary in Lacework FortiCNAPP](https://uedemo.lacework.net/ui/codesec)
+When a Pull Request in a repository is submitted, FortiCNAPP runs scans on both the source and target branches and compares the results to identify any issues / vulnerabilities which will be introduced by the source branch.
+[See summary in FortiCNAPP](https://uedemo.lacework.net/ui/codesec)
 
 #### <ins>3rd Party Vulnerabilities</ins> - Found 1 package(s) which introduces 3 new CVE(s) - Severity: ❌&nbsp;Critical
 
 <details><summary>Expand Details</summary>
 
-The Lacework FortiCNAPP's SCA tool identified the following vulnerabilities.
+FortiCNAPP's SCA tool identified the following vulnerabilities.
 <table>
     <thead>
         <tr>
@@ -73,7 +73,7 @@ The Lacework FortiCNAPP's SCA tool identified the following vulnerabilities.
 
 <details><summary>Expand Details</summary>
 
-The Lacework FortiCNAPP SAST scanner detected the following issues.
+The FortiCNAPP SAST scanner detected the following issues.
 
 | Issue | Description | Location | Severity |
 |-------|-------------|----------|----------|
@@ -87,7 +87,7 @@ The Lacework FortiCNAPP SAST scanner detected the following issues.
 
 <details><summary>Expand Details</summary>
 
-The Lacework FortiCNAPP's SCA tool found the following secrets.
+FortiCNAPP's SCA tool found the following secrets.
 
 | Secret | Category | Location | Severity |
 |--------|----------|----------|----------|
@@ -100,7 +100,7 @@ The Lacework FortiCNAPP's SCA tool found the following secrets.
 
 <details><summary>Expand Details</summary>
 
-The Lacework FortiCNAPP's IaC tool found the following violations.
+FortiCNAPP's IaC tool found the following violations.
 
 | Violation | Description | Location | Severity |
 |-----------|-------------|----------|----------|
