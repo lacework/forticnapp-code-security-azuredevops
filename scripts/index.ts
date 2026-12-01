@@ -54,7 +54,7 @@ async function postPrComment() {
         await updateThreadComment(
           orgUrl, project, repoId, prId,
           existingThread.id, firstComment.id,
-          "All issues previously detected by Lacework Code Security have been resolved!",
+          "All issues previously detected by FortiCNAPP Code Security have been resolved!",
           token
         );
         await setThreadStatus(

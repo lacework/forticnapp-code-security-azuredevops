@@ -8,7 +8,7 @@ if [ "${DEBUG:-false}" = "true" ]; then
 fi
 
 # =============================================================================
-# Lacework Code Security Azure DevOps Pipeline Scanner
+# FortiCNAPP Code Security Azure DevOps Pipeline Scanner
 #
 # Orchestrates /app/bin/unified-codesec.sh for SCA and IaC scanning.
 # Runs inside a container built FROM lacework/codesec:latest.
