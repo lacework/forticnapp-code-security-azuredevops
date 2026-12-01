@@ -1,7 +1,7 @@
 {
   "name": "lacework-codesec-azure",
   "version": "0.0.1",
-  "description": "Azure DevOps pipeline integration for Lacework Code Security",
+  "description": "Azure DevOps pipeline integration for FortiCNAPP Code Security",
   "main": "dist/index.js",
   "scripts": {},
   "license": "Apache-2.0",
